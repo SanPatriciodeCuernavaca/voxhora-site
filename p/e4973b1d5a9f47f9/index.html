@@ -10,6 +10,16 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Attorney training card: its poster carries its own title, so it is shown framed on the right
+       (on a phone, above the words) instead of under the words like the film card's picture. */
+    .reel-training::after{background:none}
+    .reel-training .reel-art{left:auto;right:3%;top:50%;transform:translateY(-50%);bottom:auto;width:46%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px;border:1px solid rgba(201,164,106,.45);opacity:1;box-shadow:0 12px 30px -12px rgba(0,0,0,.8)}
+    @media (max-width:620px){
+      .reel-training{min-height:440px}
+      .reel-training .reel-art{left:18px;right:auto;top:18px;transform:none;width:calc(100% - 36px)}
+    }
+  </style>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Voxhora">
   <meta property="og:title" content="Voxhora — Client management & voice billing for Travis County criminal-defense attorneys">
@@ -45,7 +55,7 @@
     <section class="hero">
       <h1>Voxhora</h1>
       <p class="motto">Your voice away from the office.<br><span class="motto-soft">Informed conversations and billing at your fingertips.</span></p>
-      <a class="film" href="/inside/?v=87dcf706#play" aria-label="Play Inside Voxhora, a five-minute film with sound">
+      <a class="film" href="/inside/?v=ff1f52fd#play" aria-label="Play Inside Voxhora, a five-minute film with sound">
         <svg class="film-art" viewBox="0 0 640 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
           <g fill="none" stroke="#9fb8e0" stroke-opacity=".26" stroke-width=".8">
             <ellipse cx="500" cy="160" rx="60" ry="40"/><ellipse cx="500" cy="160" rx="125" ry="82"/><ellipse cx="500" cy="160" rx="200" ry="130"/><ellipse cx="500" cy="160" rx="285" ry="182"/><ellipse cx="500" cy="160" rx="380" ry="240"/>
@@ -72,6 +82,15 @@
           <span class="reel-title">Voxhora <em>in action</em></span>
           <span class="film-lede">One case, start to finish, on Mac, iPhone, iPad and Apple Watch.</span>
           <span class="film-play"><span class="film-btn" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span class="film-label">Watch<small>Sound on · 5 min</small></span></span>
+        </span>
+      </a>
+      <a class="reel reel-training" href="/training/" aria-label="Watch the Voxhora attorney training, a 17-minute video">
+        <img class="reel-art" src="/training/poster.jpg" alt="" loading="lazy">
+        <span class="reel-copy">
+          <span class="film-eyebrow">Attorney training · 17 min</span>
+          <span class="reel-title">Attorney <em>training</em></span>
+          <span class="film-lede">Set up Voxhora, the settings you will change, one case start to finish, and the everyday tools.</span>
+          <span class="film-play"><span class="film-btn" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span class="film-label">Watch<small>Sound on · 17 min · in four parts</small></span></span>
         </span>
       </a>
       <p class="tagline-explainer">Client management and billing built specifically for Travis County criminal-defense attorneys — including CAPDS panel counsel. Notes, documents, to-dos, and voice billing, all at your fingertips.</p>
