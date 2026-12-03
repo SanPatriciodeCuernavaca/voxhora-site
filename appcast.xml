@@ -3,12 +3,12 @@
     <channel>
         <title>Voxhora-Mac</title>
         <item>
-            <title>0.2.140</title>
-            <pubDate>Thu, 19 Nov 2026 19:51:54 -0600</pubDate>
-            <sparkle:version>146</sparkle:version>
-            <sparkle:shortVersionString>0.2.140</sparkle:shortVersionString>
+            <title>0.2.141</title>
+            <pubDate>Wed, 02 Dec 2026 21:50:49 -0600</pubDate>
+            <sparkle:version>147</sparkle:version>
+            <sparkle:shortVersionString>0.2.141</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.1</sparkle:minimumSystemVersion>
-            <enclosure url="https://voxhora.app/downloads/Voxhora-Mac-0.2.140.dmg" length="67505428" type="application/octet-stream" sparkle:edSignature="+9jDe7NbrYPpJqJH++cUskDyQAKX0IpACAxwjJfAW4D1g3jz9vJ9mi5FKbQLc/4NkDpmdrE9zw32UFMTDwaXCw=="/>
+            <enclosure url="https://voxhora.app/downloads/Voxhora-Mac-0.2.141.dmg" length="68938072" type="application/octet-stream" sparkle:edSignature="i+qcvcfG7+h0io3+q9Veg585ZoEX8WR0SgCZuDc+9A9/whyv2qKZOBdY0+FN7Iorko+pas+/SVFk+2GixG81Dw=="/>
         </item>
     </channel>
 </rss>
